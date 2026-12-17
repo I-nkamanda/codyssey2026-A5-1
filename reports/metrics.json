@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "test_positive": 240,
+  "class_rate": 0.1201,
+  "classification": {
+    "Rules": {
+      "accuracy": 0.807,
+      "precision": 0.34917355371900827,
+      "recall": 0.7041666666666667,
+      "f1": 0.46685082872928174,
+      "auc": 0.8384102746212121
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8785,
+      "precision": 0.49645390070921985,
+      "recall": 0.875,
+      "f1": 0.6334841628959276,
+      "auc": 0.9504569128787878
+    },
+    "Random Forest": {
+      "accuracy": 0.899,
+      "precision": 0.5558823529411765,
+      "recall": 0.7875,
+      "f1": 0.6517241379310345,
+      "auc": 0.9387192234848485
+    }
+  },
+  "regression": {
+    "Ridge": {
+      "alpha": 1,
+      "rmse": 30.125949462414,
+      "mae": 23.932791225275782,
+      "r2": 0.8611837508895207
+    },
+    "Lasso": {
+      "alpha": 0.1,
+      "rmse": 30.12842802488953,
+      "mae": 23.929690289295916,
+      "r2": 0.8611609081970342
+    }
+  },
+  "forest_parameters": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 2
+  },
+  "feature_importance": {
+    "age": 0.05571865899060115,
+    "annual_income": 0.46664933796167163,
+    "spending_score": 0.06511450937712371,
+    "debt_ratio": 0.1702547092089032,
+    "credit_card_count": 0.03481022592102772,
+    "overdue_count_6m": 0.20745255854067263
+  }
+}
